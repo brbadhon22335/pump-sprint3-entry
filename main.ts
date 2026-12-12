@@ -47,7 +47,7 @@ const CORE: Tier = { crossSol: 38, stakeSol: 0.08, holdSlots: 200, stop: 0.01 };
 const FILLER: Tier = { crossSol: 26, stakeSol: 0.011, holdSlots: 200, stop: 0.01 };
 const STALE_SLOTS = 700; // no trade for ~4.7 min while held = dead, exit
 const WINDOW_SLOTS = 54_000; // the final window is 6 hours of slots
-const TARGET_TRIPS = 23; // guardrail is 20 coins; pace a little above it
+const TARGET_TRIPS = 21; // guardrail is 20 coins; pace a little above it
 
 interface Coin {
   realSol: number;
